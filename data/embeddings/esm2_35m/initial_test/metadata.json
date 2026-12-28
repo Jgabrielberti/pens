@@ -1,0 +1,16 @@
+{
+  "model_name": "facebook/esm2_t12_35M_UR50D",
+  "embedding_dimension": 480,
+  "vector_count": 7486,
+  "maximum_sequence_length": 1022,
+  "normalized": false,
+  "maximum_per_family": null,
+  "random_seed": 42,
+  "family_names": [
+    "PF00001",
+    "PF00069",
+    "PF00076",
+    "PF00089",
+    "PF00106"
+  ]
+}
