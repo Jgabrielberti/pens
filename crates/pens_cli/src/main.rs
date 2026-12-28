@@ -1,7 +1,5 @@
 use clap::Parser;
 use std:: path::PathBuf;
-use pens_core::Graph;
-use pens_core::create_graph;
 
 #[derive(Parser, Debug)]
 #[command(version, about, long_about = None)]
